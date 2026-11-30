@@ -13,9 +13,6 @@ class Solution {
             if(longest_str < max){
                 longest_str = max;
             }
-            //     remove s.charAt(left) from the set, left++
-            // add c
-            // update max with the window length (right - left + 1)
         }
         return longest_str;
     }
