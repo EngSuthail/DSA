@@ -10,7 +10,8 @@ class Solution {
             char c = s.charAt(i);
             if(brackets.containsKey(c)){
                 if(stack.isEmpty()) return false;
-                if(stack.pop() != brackets.get(c)) return false;
+                char top = stack.pop(); // unbox to a primitive
+                if(top != brackets.get(c)) return false;
             } else {
                 stack.push(c);
             }
